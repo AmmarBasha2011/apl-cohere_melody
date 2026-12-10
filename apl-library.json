@@ -3,7 +3,7 @@
  "package": "cohere_melody",
  "version": "1.0.0",
  "title": "مكتبة cohere_melody للغة APL",
- "description": "مكتبة cohere_melody للغة APL. كلمات عربية للغة APL تلف حزمة cohere_melody.",
+ "description": "قوالب Cohere وتحليل مخرجاتها بأسماء عربية: مخرجات الرؤية وصياغة الأوامر.",
  "entry": "cohere_melody_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
