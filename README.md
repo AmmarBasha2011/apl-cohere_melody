@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة cohere_melody للغة APL
 
 مكتبة cohere_melody للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cohere_melody`.
